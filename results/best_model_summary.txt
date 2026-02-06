@@ -1,0 +1,10 @@
+Best Model: Random Forest
+Best Accuracy: 0.9273
+
+Random Forest Results:
+- Accuracy: 0.9273
+- ROC-AUC: 0.9827
+
+XGBoost Results:
+- Accuracy: 0.8591
+- ROC-AUC: 0.9299
